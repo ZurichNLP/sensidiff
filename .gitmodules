@@ -1,0 +1,3 @@
+[submodule "SwissGov-RSD"]
+	path = SwissGov-RSD
+	url = https://github.com/ZurichNLP/SwissGov-RSD.git

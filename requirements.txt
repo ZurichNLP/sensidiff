@@ -1,0 +1,17 @@
+accelerate
+datasets
+diskcache
+fasttext-numpy2-wheel
+huggingface_hub
+jsonlines
+matplotlib
+nltk
+numpy
+openai
+python-dotenv
+sacrebleu[ja,ko]
+scipy
+tokenizers
+torch
+tqdm
+transformers>=5.0

@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+.llm_cache/
+/data/wikimatrix/
+/data/wikimatrix_filtered/
+/data/dsd*/
+/data/swissgov/
+/checkpoints/
+/out/
+/figures/
+/.idea

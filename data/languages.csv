@@ -1,0 +1,55 @@
+language,code,script,resourcedness,group
+Arabic (Egypt),ar_EG,Arabic,5,HR
+Arabic (Saudi Arabia),ar_SA,Arabic,5,HR
+Bengali,bn_IN,Bengali,3,HR
+Bhojpuri,bho_IN,Devanagari,1,Zero-shot
+Bulgarian,bg_BG,Cyrillic,3,HR
+Catalan,ca_ES,Latin,4,HR
+"Chinese (Mandarin, China)",zh_CN,Han (Simplified),5,HR
+Croatian,hr_HR,Latin,4,HR
+Czech,cs_CZ,Latin,4,HR
+Danish,da_DK,Latin,3,HR
+Dutch,nl_NL,Latin,4,HR
+Estonian,et_EE,Latin,3,Zero-shot
+Farsi,fa_IR,Arabic,4,HR
+Filipino,fil_PH,Latin,3,Zero-shot
+Finnish,fi_FI,Latin,4,HR
+French (France),fr_FR,Latin,5,HR
+German,de_DE,Latin,5,HR
+Greek,el_GR,Greek,3,HR
+Gujarati,gu_IN,Gujarati,1,Zero-shot
+Hebrew,he_IL,Hebrew,3,HR
+Hindi,hi_IN,Devanagari,4,HR
+Hungarian,hu_HU,Latin,4,HR
+Icelandic,is_IS,Latin,2,Zero-shot
+Indonesian,id_ID,Latin,3,HR
+Italian,it_IT,Latin,4,HR
+Japanese,ja_JP,Japanese,5,HR
+Kannada,kn_IN,Kannada,1,Zero-shot
+Korean,ko_KR,Hangul,4,HR
+Latvian,lv_LV,Latin,3,Zero-shot
+Lithuanian,lt_LT,Latin,3,HR
+Malayalam,ml_IN,Malayalam,1,LR
+Marathi,mr_IN,Devanagari,2,LR
+Masai,mas_KE,Latin,0,Zero-shot
+Norwegian,nb_NO,Latin,1,LR
+Polish,pl_PL,Latin,4,HR
+Portuguese (Portugal),pt_PT,Latin,4,HR
+Punjabi,pa_IN,Gurmukhi,2,LR
+Romanian,ro_RO,Latin,3,HR
+Russian,ru_RU,Cyrillic,4,HR
+Serbian (Latin),sr_Latn_RS,Latin,4,HR
+Serbian (Cyrillic),sr_Cyrl_RS,Cyrillic,4,HR
+Slovak,sk_SK,Latin,3,HR
+Slovenian,sl_SI,Latin,3,HR
+Spanish (Mexico),es_MX,Latin,5,HR
+Swahili (Kenya),sw_KE,Latin,2,LR
+Swedish,sv_SE,Latin,4,HR
+Tamil,ta_IN,Tamil,3,HR
+Telugu,te_IN,Telugu,1,LR
+Thai,th_TH,Thai,3,Zero-shot
+Turkish,tr_TR,Latin,4,HR
+Ukrainian,uk_UA,Cyrillic,3,HR
+Urdu,ur_PK,Arabic,3,HR
+Vietnamese,vi_VN,Latin,4,HR
+Zulu,zu_ZA,Latin,2,Zero-shot

@@ -1,0 +1,54 @@
+Identify the spans in Input A that are semantically dissimilar to Input B. Surround each dissimilar span with the special markers {{ }}. Leave the rest of Input A unchanged. Do not rewrite, translate, or paraphrase Input A — only add markers.
+If no span is dissimilar because the sentences are already semantically equivalent, respond with a single word: "pass".
+
+Here are examples:
+
+Example 1:
+Input A (to be marked):
+There was no reaction to the decision.
+
+Input B:
+There was international outrage for the decision.
+
+Marked Input A:
+There was {{no reaction}} to the decision.
+
+Example 2:
+Input A (to be marked):
+Microorganisms have considerable size and can be seen with your eyes.
+
+Input B:
+Microorganisms are too small to be seen by the naked eye.
+
+Marked Input A:
+Microorganisms {{have considerable size}} and {{can be seen with your eyes}}.
+
+Example 3:
+Input A (to be marked):
+It is way colder here than it used to be.
+
+Input B:
+It is much warmer here than it used to be.
+
+Marked Input A:
+It is {{way colder}} here than it used to be.
+
+Example 4:
+Input A (to be marked):
+The deputy was urged to resign for his controversial comments.
+
+Input B:
+The deputy was urged to provide an immediate apology for his controversial comments.
+
+Marked Input A:
+The deputy was urged to {{resign}} for his controversial comments.
+
+Now mark the following:
+
+Input A (to be marked):
+{text_a}
+
+Input B:
+{text_b}
+
+Simply respond with Input A with dissimilar spans surrounded by {{ }}, or respond with the single word "pass" if no edit is necessary.

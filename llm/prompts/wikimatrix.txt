@@ -1,0 +1,44 @@
+Identify the spans in Input A that are semantically dissimilar to Input B. Surround each dissimilar span with the special markers {{ }}. Leave the rest of Input A unchanged. Do not rewrite, translate, or paraphrase Input A — only add markers. Do not add any other explanations or comments.
+Note that the two inputs might be in different languages. It is important to preserve the language of Input A – mark spans in Input A only; do not translate.
+
+Here are examples:
+
+Example 1:
+Input A (to be marked):
+Celtic defeated Everton 1–0 in the final, on 10 June 1938, with a goal from Johnny Crum in extra time.
+
+Input B:
+Celtic gewann das Endspiel durch ein Tor von Johnny Crum mit 1:0.
+
+Marked Input A:
+Celtic {{defeated Everton}} 1–0 in the final, {{on 10 June 1938}}, with a goal from Johnny Crum {{in extra time}}.
+
+Example 2:
+Input A (to be marked):
+C'est la quatrième plus grande ville de Slovaquie avec une population de 81 114 habitants en 2015.
+
+Input B:
+It is the fourth-largest city of the province, with a population of 118,450.
+
+Marked Input A:
+C'est la quatrième plus grande ville de {{Slovaquie}} avec une population de {{81 114 habitants}} {{en 2015}}.
+
+Example 3:
+Input A (to be marked):
+Si Elvis peut le faire, je peux le faire.
+
+Input B:
+If Elvis can do it, I can do it.
+
+Marked Input A:
+pass
+
+Now mark the following:
+
+Input A (to be marked):
+{text_a}
+
+Input B:
+{text_b}
+
+Simply respond with Input A with dissimilar spans surrounded by {{ }}, or respond with the single word "pass" if no edit is necessary.
