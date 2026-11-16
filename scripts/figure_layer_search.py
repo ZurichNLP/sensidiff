@@ -1,5 +1,5 @@
 """
-Figure 3: Performance of DiffAlign across encoder layers
+Figure 3: Performance of CTFAlign-based DiffAlign (with instruction prompt) across encoder layers
 """
 import json
 
@@ -14,7 +14,7 @@ FIGURES = {
 
 
 def main():
-    with open(RESULTS_DIR / "diffalign_layer_sweep.json") as f:
+    with open(RESULTS_DIR / "ctfalign-prompt_layer_sweep.json") as f:
         results = json.load(f)
     (ROOT / "figures").mkdir(exist_ok=True)
     for benchmark, (label, filename) in FIGURES.items():
@@ -23,8 +23,9 @@ def main():
         print(f"{label}: best layer {best_layer} ({scores[best_layer]:.1f}); last layer {scores[-1]:.1f}")
         figure, axis = plt.subplots(figsize=(5, 2.6))
         axis.plot(range(len(scores)), scores)
+        axis.plot(best_layer, scores[best_layer], "o", color="C0", clip_on=False, zorder=3)
         axis.set_xlim(0, len(scores) - 1)
-        axis.set_ylim(0)
+        axis.set_ylim(0, 40)
         axis.set_xlabel("Layer")
         axis.set_ylabel(label)
         axis.grid(True)

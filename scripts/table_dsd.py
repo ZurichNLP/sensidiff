@@ -12,7 +12,7 @@ def scores(system: str):
 
 
 def main():
-    unsupervised_rows = [("DiffAlign (Qwen3-Embedding-4B)", scores("diffalign_qwen3-embedding-4b"))]
+    unsupervised_rows = [(r"DiffAlign\textsubscript{CTF} (Qwen3-Embedding-4B)", scores("ctfalign-prompt_qwen3-embedding-4b"))]
     unsupervised_rows += [(label, scores(system)) for system, label in LLMS.items()]
     encoder_rows = []
     for system, label in ENCODERS.items():
