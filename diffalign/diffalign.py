@@ -8,8 +8,8 @@ import jsonlines
 from benchmarks.predictions import Predictions, load_predictions
 
 ROOT = Path(__file__).parent.parent
-SWISSGOV_RSD_DIR = ROOT / "SwissGov-RSD"  # Git submodule with the DiffAlign implementation
-SWISSGOV_RSD_PYTHON = SWISSGOV_RSD_DIR / ".venv" / "bin" / "python"  # Has the requirements of the submodule installed
+SWISSGOV_RSD_DIR = ROOT / "SwissGov-RSD"  # Git submodule of the original DiffAlign implementation
+SWISSGOV_RSD_PYTHON = SWISSGOV_RSD_DIR / ".venv" / "bin" / "python"  # Has the requirements of the submodule and ctfalign installed
 
 MODEL = "Qwen/Qwen3-Embedding-4B"
 NUM_LAYERS = 36
