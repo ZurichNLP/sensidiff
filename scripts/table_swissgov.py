@@ -11,12 +11,12 @@ ENCODER_SYSTEMS = ["mmbert-small", "mmbert-base"]
 
 def main():
     distilled_systems = [f"{system}_with_distillation" for system in ENCODER_SYSTEMS]
-    all_scores = swissgov_scores(["diffalign_qwen3-embedding-4b"] + list(LLMS) + ENCODER_SYSTEMS + distilled_systems)
+    all_scores = swissgov_scores(["ctfalign-prompt_qwen3-embedding-4b"] + list(LLMS) + ENCODER_SYSTEMS + distilled_systems)
 
     def scores(system: str):
         return [all_scores[system][column] for column in COLUMNS]
 
-    unsupervised_rows = [("DiffAlign (Qwen3-Embedding-4B)", scores("diffalign_qwen3-embedding-4b"))]
+    unsupervised_rows = [(r"DiffAlign\textsubscript{CTF} (Qwen3-Embedding-4B)", scores("ctfalign-prompt_qwen3-embedding-4b"))]
     unsupervised_rows += [(label.replace("\\textit{", "").replace("}", ""), scores(system)) for system, label in LLMS.items()]
     encoder_rows = []
     for system in ENCODER_SYSTEMS:
