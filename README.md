@@ -141,7 +141,7 @@ python -m diffalign.run_layer_sweep
 python -m diffalign.run_test
 ```
 
-The CTFAlign-based variant of DiffAlign takes each token's maximum similarity only within the region that the coarse-to-fine masking of [CTFAlign](https://github.com/ZurichNLP/CTFAlign) keeps (recovery, buffer width 8); encoding and coarse alignment use the `ctfalign` package. Run it with `--method ctfalign`; layer scores go to `results/<method>-prompt_layer_sweep.json` and predictions to `predictions/*/<method>-prompt_qwen3-embedding-4b.jsonl`. Both methods now encode each text with the instruction prompt `Instruct: Retrieve parallel sentences\nQuery:`; `results/diffalign_layer_sweep.json` and `predictions/swissgov/diffalign_qwen3-embedding-4b.jsonl` are the prompt-free runs from the paper.
+The CTFAlign-based variant of DiffAlign takes each token's maximum similarity only within the region that the coarse-to-fine masking of [CTFAlign](https://github.com/ZurichNLP/CTFAlign) keeps (recovery, buffer width 8); encoding and coarse alignment use the `ctfalign` package. Run it with `--method ctfalign`; layer scores go to `results/<method>-prompt_layer_sweep.json` and predictions to `predictions/*/<method>-prompt_qwen3-embedding-4b.jsonl`.
 
 ### Inference latency
 
