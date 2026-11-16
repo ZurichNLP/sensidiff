@@ -132,7 +132,7 @@ python -m llm.run_benchmark {dsd,swissgov} --provider <provider> --model <model>
 
 ### DiffAlign<sub>CTF<sub>
 
-DiffAlign is run with the code of the `SwissGov-RSD` submodule, which needs its own environment:
+DiffAlign<sub>CTF<sub> is run with the code of the `SwissGov-RSD` submodule, which needs its own environment:
 
 ```bash
 python -m venv SwissGov-RSD/.venv
