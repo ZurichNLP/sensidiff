@@ -12,7 +12,7 @@ RESULTS_DIR = Path(__file__).parent.parent / "results"
 
 
 def results_path(method: str) -> Path:
-    return RESULTS_DIR / f"{method}_layer_sweep.json"
+    return RESULTS_DIR / f"{method}-prompt_layer_sweep.json"
 
 
 def main():

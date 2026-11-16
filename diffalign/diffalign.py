@@ -17,7 +17,7 @@ METHODS = ["diffalign", "ctfalign"]  # see predict.py
 
 
 def system_name(method: str) -> str:
-    return f"{method}_qwen3-embedding-4b"
+    return f"{method}-prompt_qwen3-embedding-4b"  # "-prompt": keeps the paper's prompt-free DiffAlign files
 
 
 def predict(samples: list, layers: list[int], method: str = "diffalign") -> dict[int, Predictions]:

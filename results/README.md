@@ -36,7 +36,9 @@ Validation scores of every hyperparameter setting that was tried (columns: `syst
 
 ### `diffalign_layer_sweep.json`
 
-Scores of DiffAlign for every layer of Qwen3-Embedding-4B on the English–German dev data, written by `diffalign.run_layer_sweep`.
+Scores of DiffAlign for every layer of Qwen3-Embedding-4B on the English–German dev data, as reported in the paper (without an instruction prompt).
+
+`<method>-prompt_layer_sweep.json` (`diffalign`, `ctfalign`) have the same format and are written by `diffalign.run_layer_sweep --method <method>`, which encodes with an instruction prompt.
 
 ```
 {"swissgov": [spearman_layer_0, ..., spearman_layer_36], "dsd": [f1_layer_0, ..., f1_layer_36]}
@@ -50,6 +52,7 @@ Index 0 is the embedding layer.
 | --- | --- |
 | `<llm>_<reasoning effort>` | LLM with the given reasoning effort |
 | `diffalign_qwen3-embedding-4b` | DiffAlign baseline |
+| `diffalign-prompt_qwen3-embedding-4b`, `ctfalign-prompt_qwen3-embedding-4b` | DiffAlign / CTFAlign-based DiffAlign with an instruction prompt |
 | `<encoder>` | Encoder fine-tuned on the benchmark, without distillation |
 | `<encoder>_with_distillation` | Encoder distilled on WikiMatrix, then fine-tuned on the benchmark |
 | `<encoder>_distillation_only` | Distilled encoder without fine-tuning |

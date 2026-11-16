@@ -1,5 +1,5 @@
 """
-Figure 3: Performance of DiffAlign across encoder layers
+Figure 3: Performance of CTFAlign-based DiffAlign (with instruction prompt) across encoder layers
 """
 import json
 
@@ -14,7 +14,7 @@ FIGURES = {
 
 
 def main():
-    with open(RESULTS_DIR / "diffalign_layer_sweep.json") as f:
+    with open(RESULTS_DIR / "ctfalign-prompt_layer_sweep.json") as f:
         results = json.load(f)
     (ROOT / "figures").mkdir(exist_ok=True)
     for benchmark, (label, filename) in FIGURES.items():

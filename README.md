@@ -50,7 +50,7 @@ The commands print LaTeX code, based on the results stored in this repository:
 | Table 10 (ablations) | `python -m scripts.table_ablations` |
 | Table 11 (one-sided vs. two-sided) | `python -m scripts.table_one_vs_two_sided` |
 | Figure 2 (resourcedness) | `python -m scripts.figure_resource_distribution` |
-| Figure 3 (DiffAlign layers) | `python -m scripts.figure_layer_search` |
+| Figure 3 (CTFAlign-based DiffAlign layers) | `python -m scripts.figure_layer_search` |
 | Prompts (Appendix E) | `python -m scripts.table_prompts {dsd,xdsd,wikimatrix}` |
 
 ## Regenerating the results
@@ -141,7 +141,7 @@ python -m diffalign.run_layer_sweep
 python -m diffalign.run_test
 ```
 
-The CTFAlign-based variant of DiffAlign takes each token's maximum similarity only within the region that the coarse-to-fine masking of [CTFAlign](https://github.com/ZurichNLP/CTFAlign) keeps (recovery, buffer width 8); encoding and coarse alignment use the `ctfalign` package. Run it with `--method ctfalign`; layer scores go to `results/<method>_layer_sweep.json` and predictions to `predictions/*/<method>_qwen3-embedding-4b.jsonl`.
+The CTFAlign-based variant of DiffAlign takes each token's maximum similarity only within the region that the coarse-to-fine masking of [CTFAlign](https://github.com/ZurichNLP/CTFAlign) keeps (recovery, buffer width 8); encoding and coarse alignment use the `ctfalign` package. Run it with `--method ctfalign`; layer scores go to `results/<method>-prompt_layer_sweep.json` and predictions to `predictions/*/<method>-prompt_qwen3-embedding-4b.jsonl`. Both methods now encode each text with the instruction prompt `Instruct: Retrieve parallel sentences\nQuery:`; `results/diffalign_layer_sweep.json` and `predictions/swissgov/diffalign_qwen3-embedding-4b.jsonl` are the prompt-free runs from the paper.
 
 ### Inference latency
 
