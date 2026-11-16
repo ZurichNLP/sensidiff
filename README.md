@@ -130,7 +130,7 @@ python -m llm.run_benchmark {dsd,swissgov} --provider <provider> --model <model>
 | `gpt-5.6-terra_none` | `azure` | `gpt-5.6-terra` |
 | `gpt-5.6-terra_high` | `azure` | `gpt-5.6-terra` |
 
-### DiffAlign
+### DiffAlign<sub>CTF<sub>
 
 DiffAlign is run with the code of the `SwissGov-RSD` submodule, which needs its own environment:
 
