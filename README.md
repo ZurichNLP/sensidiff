@@ -130,9 +130,9 @@ python -m llm.run_benchmark {dsd,swissgov} --provider <provider> --model <model>
 | `gpt-5.6-terra_none` | `azure` | `gpt-5.6-terra` |
 | `gpt-5.6-terra_high` | `azure` | `gpt-5.6-terra` |
 
-### DiffAlign<sub>CTF<sub>
+### DiffAlign<sub>CTF</sub>
 
-DiffAlign<sub>CTF<sub> is run with the code of the `SwissGov-RSD` submodule, which needs its own environment:
+DiffAlign<sub>CTF</sub> is run with the code of the `SwissGov-RSD` submodule, which needs its own environment:
 
 ```bash
 python -m venv SwissGov-RSD/.venv
