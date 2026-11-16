@@ -24,7 +24,7 @@ def main():
         figure, axis = plt.subplots(figsize=(5, 2.6))
         axis.plot(range(len(scores)), scores)
         axis.set_xlim(0, len(scores) - 1)
-        axis.set_ylim(0)
+        axis.set_ylim(0, 40)
         axis.set_xlabel("Layer")
         axis.set_ylabel(label)
         axis.grid(True)
