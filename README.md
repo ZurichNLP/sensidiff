@@ -136,10 +136,12 @@ DiffAlign is run with the code of the `SwissGov-RSD` submodule, which needs its 
 
 ```bash
 python -m venv SwissGov-RSD/.venv
-SwissGov-RSD/.venv/bin/pip install -r SwissGov-RSD/requirements.txt
+SwissGov-RSD/.venv/bin/pip install -r SwissGov-RSD/requirements.txt ctfalign
 python -m diffalign.run_layer_sweep
 python -m diffalign.run_test
 ```
+
+The CTFAlign-based variant of DiffAlign takes each token's maximum similarity only within the region that the coarse-to-fine masking of [CTFAlign](https://github.com/ZurichNLP/CTFAlign) keeps (recovery, buffer width 8); encoding and coarse alignment use the `ctfalign` package. Run it with `--method ctfalign`; layer scores go to `results/<method>_layer_sweep.json` and predictions to `predictions/*/<method>_qwen3-embedding-4b.jsonl`.
 
 ### Inference latency
 
