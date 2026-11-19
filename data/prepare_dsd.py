@@ -34,8 +34,8 @@ def main():
                     "text_b": " ".join(sample.tokens_b),
                     "tokens_a": sample.tokens_a,
                     "tokens_b": sample.tokens_b,
-                    "labels_a": sample.labels_a,
-                    "labels_b": sample.labels_b,
+                    "labels_a": sample.labels_a if dsd.is_english(sample.lang_a) else [-1] * len(sample.tokens_a),
+                    "labels_b": sample.labels_b if dsd.is_english(sample.lang_b) else [-1] * len(sample.tokens_b),
                     "lang_a": sample.lang_a,
                     "lang_b": sample.lang_b,
                 }, ensure_ascii=False) + "\n")

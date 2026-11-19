@@ -63,18 +63,31 @@ def swap_sides(sample: dict) -> dict:
     }
 
 
+def has_labels(labels) -> bool:
+    """Whether a side contains at least one known token label."""
+    return labels is not None and any(label != -1 for label in labels)
+
+
 def load_training_data(path: Path, tokenizer, two_sided: bool = False, max_length: Optional[int] = None) -> Dataset:
     """
-    Every text pair is used in both directions.
+    Fully supervised pairs are used in both directions.
+    Partially masked pairs contribute only their supervised direction (or one joint pair).
     Sides without labels are skipped (one-sided) or the whole pair is skipped (two-sided).
     """
     with open(path) as f:
         samples = [json.loads(line) for line in f]
-    samples = samples + [swap_sides(sample) for sample in samples]
+    samples = samples + [
+        swap_sides(sample) for sample in samples
+        if not two_sided or (has_labels(sample["labels_a"]) and has_labels(sample["labels_b"]))
+    ]
     if two_sided:
-        samples = [sample for sample in samples if sample["labels_a"] is not None and sample["labels_b"] is not None]
+        samples = [
+            sample for sample in samples
+            if sample["labels_a"] is not None and sample["labels_b"] is not None
+            and (has_labels(sample["labels_a"]) or has_labels(sample["labels_b"]))
+        ]
     else:
-        samples = [sample for sample in samples if sample["labels_b"] is not None]
+        samples = [sample for sample in samples if has_labels(sample["labels_b"])]
     return Dataset.from_list([encode_sample(sample, tokenizer, two_sided, max_length) for sample in samples])
 
 
