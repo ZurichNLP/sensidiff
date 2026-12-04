@@ -1,6 +1,6 @@
 # SensiDiff
 
-Code for the paper "SensiDiff: Distilling Structured Text Comparison into Encoder Models".
+Code for the paper "[SensiDiff: Distilling Structured Text Comparison into Encoder Models](https://arxiv.org/abs/2612.05725)".
 
 ## Installation
 
