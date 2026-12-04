@@ -155,3 +155,17 @@ python -m scripts.benchmark_latency llm --provider <provider> --model <model> [-
 ```bash
 python -m unittest discover -s tests -t .
 ```
+
+## Citation
+
+```bibtex
+@misc{vamvas-et-al-2026-sensidiff,
+      title={SensiDiff: Distilling Structured Text Comparison into Encoder Models},
+      author={Jannis Vamvas and Michelle Wastl and Rico Sennrich},
+      year={2026},
+      eprint={2612.05725},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.05725},
+}
+```
